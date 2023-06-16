@@ -1,4 +1,6 @@
-# Einführung
+# Einführung und Ziele 
+
+## Aufgabenstellung
 
 Das Projekt [sqs-project-weather-check](https://github.com/Daumel/sqs-project-weather-check) entstand im Rahmen des Moduls "Software-Qualitätssicherung" der Technischen Hochschule Rosenheim. Die Aufgabe bestand darin, eine Anwendung in .NET, Java oder TypeScript zu entwickeln und die Qualität mit State-of-the-Art Maßnahmen sicherzustellen.
 
@@ -11,7 +13,7 @@ Bei der für das Projekt gewählten Anwendung handelt es sich um eine mit TypeSc
 
 Unter einem Wetter-Check ist in diesem Kontext ein Datenbankeintrag zu verstehen. Er repräsentiert eine in der Anwendung stattgefundene Wetterabfrage und enthält u.a. den Namen der Stadt und die zum Zeitpunkt der Abfrage gemessene Temperatur.
 
-# Qualitätsziele
+## Qualitätsziele
 
 Die Auswahl der Qualitätsziele orientiert sich an dem Qualitätsmodell der ISO/IEC 25010. In der folgenden Tabelle werden die Qualitätsziele aufgeführt, die bei der Absicherung von _Weather Check_ besonders im Fokus standen:
 
@@ -22,7 +24,9 @@ Die Auswahl der Qualitätsziele orientiert sich an dem Qualitätsmodell der ISO/
 | Sicherheit | Die Anwendung muss widerstandsfähig gegen potenzielle Angriffe sein. Sicherheitslücken könnten den Ruf der Anwendung schädigen, daher ist Sicherheit ein zentraler Aspekt der Entwicklung.|
 | Performance  | Die Anwendung muss eine schnelle Reaktionszeit aufweisen. Lange Ladezeiten oder Verzögerungen können zu Benutzerfrustration führen und die allgemeine Zufriedenheit mit der Anwendung beeinträchtigen. |
 
-# Kontextdiagramm
+# Kontextabgrenzung
+
+Das nachfolgende Kontextdiagramm veranschaulicht, wie _Weather Check_ in seine Umgebung eingebettet ist:
 
 ![Kontextdiagramm](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/a61ea74c-ff73-44ff-9172-26216ad7ed43)
 
