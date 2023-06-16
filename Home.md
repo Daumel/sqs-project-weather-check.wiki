@@ -24,6 +24,11 @@ Die Auswahl der Qualitätsziele orientiert sich an dem Qualitätsmodell der ISO/
 
 # Kontextabgrenzung
 
+Das folgende Kontextdiagramm zeigt die Einbettung des Systems in seine Umgebung:
+
+![Kontextdiagramm drawio](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/89b17a6e-5705-4b0b-b5a9-79f05d6d1069)
+
+Die [OpenWeather API](https://openweathermap.org/api) macht dies und das...
 
 # Lösungsstrategie
 
