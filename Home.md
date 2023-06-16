@@ -4,10 +4,12 @@ Das Projekt [sqs-project-weather-check](https://github.com/Daumel/sqs-project-we
 
 Bei der für das Projekt gewählten Anwendung handelt es sich um eine mit TypeScript entwickelte Wetter-App namens _Weather Check_. Ihre Hauptfunktionalität ist es, Benutzern die Möglichkeit zu geben, das aktuelle Wetter für eine von ihnen ausgewählte Stadt abzurufen. Doch _Weather Check_ bietet mehr als das. Es verfügt über eine Reihe von API-Endpunkten, die eine programmatische Interaktion mit den bereitgestellten Daten ermöglichen. Diese Endpunkte bieten folgende Funktionen:
 * Abruf von Städten anhand eines Suchbegriffes
-* Abruf der in der App ausgeführten Wetter-Checks
-* Abruf von Wetterdaten für spezifische geografische Koordinaten (Längen- und Breitengrad)
+* Abruf von Wetterdaten anhand des Längen- und Breitengrads
+* Abruf von Wetter-Checks
 * Hinzufügen von Wetter-Checks
 * Löschen von Wetter-Checks anhand des Stadtnamens
+
+Unter einem Wetter-Check ist in diesem Kontext ein Datenbankeintrag zu verstehen, der ... 
 
 ## Qualitätsziele
 
