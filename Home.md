@@ -1,165 +1,25 @@
-# 
-
-**Über arc42**
-
-arc42, das Template zur Dokumentation von Software- und
-Systemarchitekturen.
-
-Template Version 8.2 DE. (basiert auf AsciiDoc Version), Januar 2023
-
-Created, maintained and © by Dr. Peter Hruschka, Dr. Gernot Starke and
-contributors. Siehe <https://arc42.org>.
-
-<div class="note">
-
-Diese Version des Templates enthält Hilfen und Erläuterungen. Sie dient
-der Einarbeitung in arc42 sowie dem Verständnis der Konzepte. Für die
-Dokumentation eigener System verwenden Sie besser die *plain* Version.
-
-</div>
-
 # Einführung und Ziele
 
-Beschreibt die wesentlichen Anforderungen und treibenden Kräfte, die bei
-der Umsetzung der Softwarearchitektur und Entwicklung des Systems
-berücksichtigt werden müssen.
+Das Projekt [sqs-project-weather-check](https://github.com/Daumel/sqs-project-weather-check) entstand im Rahmen des Moduls "Software-Qualitätssicherung" der Technischen Hochschule Rosenheim. Die Aufgabe bestand darin, eine Anwendung in .NET, Java oder TypeScript zu entwickeln und die Qualität mit State-of-the-Art Maßnahmen sicherzustellen.
 
-Dazu gehören:
-
--   zugrunde liegende Geschäftsziele,
-
--   wesentliche Aufgabenstellungen,
-
--   wesentliche funktionale Anforderungen,
-
--   Qualitätsziele für die Architektur und
-
--   relevante Stakeholder und deren Erwartungshaltung.
-
-## Aufgabenstellung
-
-<div class="formalpara-title">
-
-**Inhalt**
-
-</div>
-
-Kurzbeschreibung der fachlichen Aufgabenstellung, treibenden Kräfte,
-Extrakt (oder Abstract) der Anforderungen. Verweis auf (hoffentlich
-vorliegende) Anforderungsdokumente (mit Versionsbezeichnungen und
-Ablageorten).
-
-<div class="formalpara-title">
-
-**Motivation**
-
-</div>
-
-Aus Sicht der späteren Nutzung ist die Unterstützung einer fachlichen
-Aufgabe oder Verbesserung der Qualität der eigentliche Beweggrund, ein
-neues System zu schaffen oder ein bestehendes zu modifizieren.
-
-<div class="formalpara-title">
-
-**Form**
-
-</div>
-
-Kurze textuelle Beschreibung, eventuell in tabellarischer Use-Case Form.
-Sofern vorhanden, sollte die Aufgabenstellung Verweise auf die
-entsprechenden Anforderungsdokumente enthalten.
-
-Halten Sie diese Auszüge so knapp wie möglich und wägen Sie Lesbarkeit
-und Redundanzfreiheit gegeneinander ab.
-
-Siehe [Anforderungen und Ziele](https://docs.arc42.org/section-1/) in
-der online-Dokumentation (auf Englisch!).
+Bei der für das Projekt gewählten Anwendung handelt es sich um eine mit TypeScript entwickelte Wetter-App namens _Weather Check_. Ihre Hauptfunktionalität ist es, Benutzern die Möglichkeit zu geben, das aktuelle Wetter für eine von ihnen ausgewählte Stadt abzurufen. Doch _Weather Check_ bietet mehr als das. Es verfügt über eine Reihe von API-Endpunkten, die eine programmatische Interaktion mit den bereitgestellten Daten ermöglichen. Diese Endpunkte bieten folgende Funktionen:
+* Prüfen der in der App ausgeführten Wetter-Checks
+* Manuelles Hinzufügen von Wetter-Checks
+* Suchen von Städten basierend auf einem bestimmten Suchbegriff
+* Abrufen von Wetterdaten für spezifische geografische Koordinaten (Längen- und Breitengrade)
 
 ## Qualitätsziele
 
 <div class="formalpara-title">
 
-**Inhalt**
+Die Auswahl der Qualitätsziele orientiert sich an dem Qualitätsmodell der ISO/IEC 25010. In der folgenden Tabelle werden die Qualitätsziele aufgeführt, die bei der Absicherung von _Weather Check_ besonders im Fokus standen:
 
-</div>
-
-Die Top-3 bis Top-5 der Qualitätsanforderungen für die Architektur,
-deren Erfüllung oder Einhaltung den maßgeblichen Stakeholdern besonders
-wichtig sind. Gemeint sind hier wirklich Qualitätsziele, die nicht
-unbedingt mit den Zielen des Projekts übereinstimmen. Beachten Sie den
-Unterschied.
-
-Hier ein Überblick möglicher Themen (basierend auf dem ISO 25010
-Standard):
-
-![Kategorien von
-Qualitätsanforderungen](images/01_2_iso-25010-topics-DE.drawio.png)
-
-<div class="formalpara-title">
-
-**Motivation**
-
-</div>
-
-Weil Qualitätsziele grundlegende Architekturentscheidungen oft
-maßgeblich beeinflussen, sollten Sie die für Ihre Stakeholder relevanten
-Qualitätsziele kennen, möglichst konkret und operationalisierbar.
-
-<div class="formalpara-title">
-
-**Form**
-
-</div>
-
-Tabellarische Darstellung der Qualitätsziele mit möglichst konkreten
-Szenarien, geordnet nach Prioritäten.
-
-## Stakeholder
-
-<div class="formalpara-title">
-
-**Inhalt**
-
-</div>
-
-Expliziter Überblick über die Stakeholder des Systems – über alle
-Personen, Rollen oder Organisationen –, die
-
--   die Architektur kennen sollten oder
-
--   von der Architektur überzeugt werden müssen,
-
--   mit der Architektur oder dem Code arbeiten (z.B. Schnittstellen
-    nutzen),
-
--   die Dokumentation der Architektur für ihre eigene Arbeit benötigen,
-
--   Entscheidungen über das System und dessen Entwicklung treffen.
-
-<div class="formalpara-title">
-
-**Motivation**
-
-</div>
-
-Sie sollten die Projektbeteiligten und -betroffenen kennen, sonst
-erleben Sie später im Entwicklungsprozess Überraschungen. Diese
-Stakeholder bestimmen unter anderem Umfang und Detaillierungsgrad der
-von Ihnen zu leistenden Arbeit und Ergebnisse.
-
-<div class="formalpara-title">
-
-**Form**
-
-</div>
-
-Tabelle mit Rollen- oder Personennamen, sowie deren Erwartungshaltung
-bezüglich der Architektur und deren Dokumentation.
-
-| Rolle        | Kontakt        | Erwartungshaltung |
-|--------------|----------------|-------------------|
-| *\<Rolle-1>* | *\<Kontakt-1>* | *\<Erwartung-1>*  |
-| *\<Rolle-2>* | *\<Kontakt-2>* | *\<Erwartung-2>*  |
+| Qualitätsziel | Erläuterung und Motivation |
+| ------------- | ------------- |
+| Funktionalität | Die Anwendung muss alle erwarteten Funktionen zuverlässig ausführen und sich korrekt verhalten. Ein funktional korrektes Verhalten ist das Fundament jeder Anwendung und entscheidend für die Nutzerzufriedenheit. |
+| Wartbarkeit  | Die Anwendung muss so strukturiert und dokumentiert sein, dass sie leicht gewartet und erweitert werden kann. Der Code sollte klar und verständlich geschrieben sein, die Architektur sollte logisch und nachvollziehbar gestaltet sein. Dies ermöglicht nicht nur schnelle Anpassungen und Fehlerbehebungen, sondern erleichtert auch die Einbindung neuer Entwickler.|
+| Sicherheit | Die Anwendung muss widerstandsfähig gegen potenzielle Angriffe sein. Sicherheitslücken könnten den Ruf der Anwendung schädigen, daher ist Sicherheit ein zentraler Aspekt der Entwicklung.|
+| Performance  | Die Anwendung muss eine schnelle Reaktionszeit aufweisen. Lange Ladezeiten oder Verzögerungen können zu Benutzerfrustration führen und die allgemeine Zufriedenheit mit der Anwendung beeinträchtigen. |
 
 # Randbedingungen
 
