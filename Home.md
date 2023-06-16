@@ -2,14 +2,14 @@
 
 Das Projekt [sqs-project-weather-check](https://github.com/Daumel/sqs-project-weather-check) entstand im Rahmen des Moduls "Software-Qualitätssicherung" der Technischen Hochschule Rosenheim. Die Aufgabe bestand darin, eine Anwendung in .NET, Java oder TypeScript zu entwickeln und die Qualität mit State-of-the-Art Maßnahmen sicherzustellen.
 
-Bei der für das Projekt gewählten Anwendung handelt es sich um eine mit TypeScript entwickelte Wetter-App namens _Weather Check_. Ihre Hauptfunktionalität ist es, Benutzern die Möglichkeit zu geben, das aktuelle Wetter für eine von ihnen ausgewählte Stadt abzurufen. Doch _Weather Check_ bietet mehr als das. Es verfügt über eine Reihe von API-Endpunkten, die eine programmatische Interaktion mit den bereitgestellten Daten ermöglichen. Diese Endpunkte bieten folgende Funktionen:
+Bei der für das Projekt gewählten Anwendung handelt es sich um eine mit TypeScript entwickelte Wetter-App namens _Weather Check_. Ihre Hauptfunktionalität ist es, die aktuelle Temperatur für eine von dem Benutzer ausgewählte Stadt abzurufen. Doch _Weather Check_ bietet mehr als das. Es verfügt über eine Reihe von API-Endpunkten, die eine programmatische Interaktion mit den bereitgestellten Daten ermöglichen. Diese Endpunkte bieten folgende Funktionen:
 * Abruf von Städten anhand eines Suchbegriffes
 * Abruf von Wetterdaten anhand des Längen- und Breitengrads
 * Abruf von Wetter-Checks
 * Hinzufügen von Wetter-Checks
 * Löschen von Wetter-Checks anhand des Stadtnamens
 
-Unter einem Wetter-Check ist in diesem Kontext ein Datenbankeintrag zu verstehen, der ... 
+Unter einem Wetter-Check ist in diesem Kontext ein Datenbankeintrag zu verstehen. Er repräsentiert eine in der Anwendung stattgefundene Wetterabfrage und enthält u.a. den Namen der Stadt und die zum Zeitpunkt der Abfrage gemessene Temperatur.
 
 # Qualitätsziele
 
@@ -24,7 +24,7 @@ Die Auswahl der Qualitätsziele orientiert sich an dem Qualitätsmodell der ISO/
 
 # Kontextdiagramm
 
-![Kontextdiagramm](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/c004ef41-fcb3-4c10-919c-af2c1a5ea212)
+![Kontextdiagramm](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/a61ea74c-ff73-44ff-9172-26216ad7ed43)
 
 # Lösungsstrategie
 
