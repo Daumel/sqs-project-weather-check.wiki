@@ -21,45 +21,6 @@ Die Auswahl der Qualitätsziele orientiert sich an dem Qualitätsmodell der ISO/
 | Sicherheit | Die Anwendung muss widerstandsfähig gegen potenzielle Angriffe sein. Sicherheitslücken könnten den Ruf der Anwendung schädigen, daher ist Sicherheit ein zentraler Aspekt der Entwicklung.|
 | Performance  | Die Anwendung muss eine schnelle Reaktionszeit aufweisen. Lange Ladezeiten oder Verzögerungen können zu Benutzerfrustration führen und die allgemeine Zufriedenheit mit der Anwendung beeinträchtigen. |
 
-# Randbedingungen
-
-<div class="formalpara-title">
-
-**Inhalt**
-
-</div>
-
-Randbedingungen und Vorgaben, die ihre Freiheiten bezüglich Entwurf,
-Implementierung oder Ihres Entwicklungsprozesses einschränken. Diese
-Randbedingungen gelten manchmal organisations- oder firmenweit über die
-Grenzen einzelner Systeme hinweg.
-
-<div class="formalpara-title">
-
-**Motivation**
-
-</div>
-
-Für eine tragfähige Architektur sollten Sie genau wissen, wo Ihre
-Freiheitsgrade bezüglich der Entwurfsentscheidungen liegen und wo Sie
-Randbedingungen beachten müssen. Sie können Randbedingungen vielleicht
-noch verhandeln, zunächst sind sie aber da.
-
-<div class="formalpara-title">
-
-**Form**
-
-</div>
-
-Einfache Tabellen der Randbedingungen mit Erläuterungen. Bei Bedarf
-unterscheiden Sie technische, organisatorische und politische
-Randbedingungen oder übergreifende Konventionen (beispielsweise
-Programmier- oder Versionierungsrichtlinien, Dokumentations- oder
-Namenskonvention).
-
-Siehe [Randbedingungen](https://docs.arc42.org/section-2/) in der
-online-Dokumentation (auf Englisch!).
-
 # Kontextabgrenzung
 
 <div class="formalpara-title">
