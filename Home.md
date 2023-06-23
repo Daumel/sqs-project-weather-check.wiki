@@ -59,8 +59,8 @@ Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben 
 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
-| Statische Codeanalyse: Abhängigkeiten | |
-| Penetrationstests |  |
+| Statische Codeanalyse: Abhängigkeiten | In Projekten werden oftmals Module von Drittanbietern genutzt, die möglicherweise Schwachstellen aufweisen können. Um die Sicherheit von diesen Modulen zu überprüfen, wird das Tool Snyk eingesetzt. Es führt zum einen bei einem Pull-Request einen Check für neue Abhängigkeiten durch. Zum anderen überprüft es täglich die Abhängigkeiten der gesamten Codebasis und stellt bei Bedarf einen Pull-Request. |
+| Penetrationstests | Penetrationstests decken Sicherheitslücken in der Software auf, die von potenziellen Angreifern ausgenutzt werden könnten. Das Tool ZED Attack Proxy wird im Projekt verwendet, um Sicherheitslücken in der Produktionsumgebung zu identifizieren und bei dem Issues-Tab zu hinterlegen. |
 
 ## Performance
 
