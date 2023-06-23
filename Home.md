@@ -52,8 +52,8 @@ Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben 
 | Statische Codeanalyse: Code-Smells und Bug-Patterns | Es werden die Tools SonarQube und ESLint eingesetzt, um Code-Smells und Bug-Patterns frühzeitig zu identifizieren. |
 | Statische Codeanalyse: Formatierung | Als Tool zur Code-Formatierung wird Prettier verwendet. Dies gewährleistet eine konsistente und gut lesbare Formatierung des Codes. |
 | Architekturtests | Zur Sicherstellung der Architekturrichtlinien wird das Tool Dependency Cruiser eingesetzt. Es ermöglicht die Durchführung von Architekturtests, um sicherzustellen, dass die definierte Struktur der Software eingehalten wird. |
-| Git Hooks | Mithilfe von Husky und lint-staged werden beim Installieren der Abhängigkeiten Git Hooks eingerichtet. Durch die Git Hooks werden vor jedem Commit automatisch Auto-Fix-Operationen von Prettier und ESLint ausgeführt, um vermeidbare Formatierungsfehler sowie Code-Smells und Bug-Patterns zu beheben, bevor diese die Pipeline fehlschlagen lassen. |
-| Logging | Durch Logging wird es Entwicklern ermöglicht, Fehler nachzuverfolgen und zu analysieren. Durch die Verwendung von pino als Logger werden wichtige Informationen protokolliert, um die Fehlerdiagnose und -behebung zu erleichtern. |
+| Git Hooks | Mithilfe von Husky und lint-staged werden beim Installieren der Abhängigkeiten Git Hooks eingerichtet. Durch die Git Hooks werden vor jedem Commit automatisch Auto-Fix-Operationen von Prettier und ESLint ausgeführt, um Formatierungsfehler sowie vermeidbare Code-Smells und Bug-Patterns zu beheben, bevor diese die Pipeline fehlschlagen lassen. |
+| Logging | Logging ermöglicht es Entwicklern, Fehler nachzuverfolgen und zu analysieren. Durch die Verwendung von pino als Logger werden wichtige Informationen protokolliert, um die Fehlerdiagnose und -behebung zu erleichtern. |
 
 ## Sicherheit
 
