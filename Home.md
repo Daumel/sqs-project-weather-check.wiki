@@ -41,9 +41,9 @@ Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben 
 | Unit-Tests |  |
 | Integrationstests | |
 | End-to-End-Tests | |
-| Testen mit Produktionsdaten |  |
-| 80%-Coverage | |
-| Deployment-Preview | |
+| Testen mit Produktionsdaten | Die Integrations- und End-to-End-Tests sollen in der CI-Pipeline Produktionsdaten verwenden, um die Testszenarien möglichst realitätsnah zu gestalten. Potenzielle Probleme, die nur in der Produktionsumgebung auftreten, können dadurch frühzeitig erkannt werden. |
+| 80%-Line-Coverage | Die 80%-Line-Coverage Vorgabe stellt sicher, dass eine ausreichende Menge des Codes überprüft wird. Die Wahl des Grenzwertes basiert auf den empfohlenen Quality Gate Einstellungen von SonarQube. Zur Berechnung der Coverage sollen die mit Jest durchgeführten Unit- und Integrationstests verwendet werden. |
+| Deployment-Preview | Wenn ein Pull-Request gestellt wird, soll mithilfe der Plattform "Vercel" ein Deployment-Preview erzeugt werden. Dies ermöglicht es den Entwicklern, vor dem Merge zu überprüfen, ob die vorgenommenen Änderungen in der Deployment-Umgebung funktionieren. |
 
 ## Wartbarkeit
 
