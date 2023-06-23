@@ -38,7 +38,7 @@ Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben 
 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
-| Unit-Tests | Unit-Tests sichern die Funktionalität der Software, indem sie einzelne Komponenten isoliert prüfen. Für die Durchführung der Unit-Tests wird das Frameworks Jest verwendet. Der Mock Service Worker wird für die Simulation der API-Aufrufe eingesetzt. |
+| Unit-Tests | Unit-Tests sichern die Funktionalität der Software, indem sie einzelne Komponenten isoliert prüfen. Für die Durchführung der Unit-Tests wird das Framework Jest verwendet. Der Mock Service Worker wird für die Simulation der API-Aufrufe eingesetzt. |
 | Integrationstests | Die Durchführung von Integrationstests ermöglicht es, das Zusammenspiel verschiedener Komponenten zu überprüfen. Jest wird hier ebenfalls als Framework verwendet, um eine einheitliche Testumgebung für Unit- und Integrationstests zu schaffen. |
 | End-to-End-Tests | End-to-End-Tests kommen zum Einsatz, um die reibungslose Durchführung von Anwender-Workflows sicherzustellen. Für diese Tests wird das Framework Cypress in Verbindung mit Cucumber verwendet, um eine klare Definition der funktionalen Anforderungen zu ermöglichen. |
 | Testen mit Produktionsdaten | Die in der CI-Pipeline durchgeführten Integrations- und End-to-End-Tests verwenden Produktionsdaten, um die Testszenarien möglichst realitätsnah zu gestalten. Potenzielle Probleme, die nur in der Produktionsumgebung auftreten, können dadurch frühzeitig erkannt werden. |
