@@ -38,28 +38,28 @@ Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben 
 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
-| Unit-Tests | Unit-Tests sichern die Funktionalität der Software, indem sie einzelne Komponenten isoliert prüfen. Zur Durchführung der Unit-Tests ist die Verwendung des Frameworks Jest vorgegeben, während der Mock Service Worker zur Simulation der API-Aufrufe eingesetzt werden soll. |
-| Integrationstests | Die Durchführung von Integrationstests ermöglicht es, das Zusammenspiel verschiedener Komponenten zu überprüfen. Jest soll hier ebenfalls als Framework verwendet werden, um eine einheitliche Testumgebung für Unit- und Integrationstests zu schaffen. |
-| End-to-End-Tests | End-to-End-Tests kommen zum Einsatz, um die reibungslose Durchführung von Anwender-Workflows sicherzustellen. Für diese Tests soll das Framework Cypress in Verbindung mit Cucumber verwendet werden, um eine klare Definition der funktionalen Anforderungen zu ermöglichen. |
-| Testen mit Produktionsdaten | Die in der CI-Pipeline durchgeführten Integrations- und End-to-End-Tests sollen Produktionsdaten verwenden, um die Testszenarien möglichst realitätsnah zu gestalten. Potenzielle Probleme, die nur in der Produktionsumgebung auftreten, können dadurch frühzeitig erkannt werden. |
-| 80%-Line-Coverage | Die 80%-Line-Coverage Vorgabe stellt sicher, dass eine ausreichende Menge des Codes überprüft wird. Zur Berechnung der Coverage sollen die mit Jest durchgeführten Unit- und Integrationstests verwendet werden. |
-| Deployment-Preview | Wenn ein Pull-Request gestellt wird, soll mithilfe der Plattform "Vercel" ein Deployment-Preview erzeugt werden. Dies ermöglicht es den Entwicklern, vor dem Merge zu überprüfen, ob die vorgenommenen Änderungen in der Deployment-Umgebung funktionieren. |
+| Unit-Tests | Unit-Tests sichern die Funktionalität der Software, indem sie einzelne Komponenten isoliert prüfen. Zur Durchführung der Unit-Tests ist die Verwendung des Frameworks Jest vorgegeben, während der Mock Service Worker zur Simulation der API-Aufrufe eingesetzt wird. |
+| Integrationstests | Die Durchführung von Integrationstests ermöglicht es, das Zusammenspiel verschiedener Komponenten zu überprüfen. Jest wird hier ebenfalls als Framework verwendet, um eine einheitliche Testumgebung für Unit- und Integrationstests zu schaffen. |
+| End-to-End-Tests | End-to-End-Tests kommen zum Einsatz, um die reibungslose Durchführung von Anwender-Workflows sicherzustellen. Für diese Tests wird das Framework Cypress in Verbindung mit Cucumber verwendet, um eine klare Definition der funktionalen Anforderungen zu ermöglichen. |
+| Testen mit Produktionsdaten | Die in der CI-Pipeline durchgeführten Integrations- und End-to-End-Tests verwenden Produktionsdaten, um die Testszenarien möglichst realitätsnah zu gestalten. Potenzielle Probleme, die nur in der Produktionsumgebung auftreten, können dadurch frühzeitig erkannt werden. |
+| 80%-Line-Coverage | Die 80%-Line-Coverage Vorgabe stellt sicher, dass eine ausreichende Menge des Codes überprüft wird. Zur Berechnung der Coverage werden die mit Jest durchgeführten Unit- und Integrationstests verwendet. |
+| Deployment-Preview | Wenn ein Pull-Request gestellt wird, wird mithilfe der Plattform "Vercel" ein Deployment-Preview erzeugt. Dies ermöglicht es den Entwicklern, vor dem Merge zu überprüfen, ob die vorgenommenen Änderungen in der Deployment-Umgebung funktionieren. |
 
 ## Wartbarkeit
 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
-| Überprüfung - Code-Smells und Bug-Patterns |  |
-| Überprüfung - Abhängigkeiten | |
-| Überprüfung - Formatierung | |
-| Architekturtests |  |
-| Git Hooks |  |
-| Logging |  |
+| Statische Code-Analyse- Code-Smells und Bug-Patterns | Es werden die Tools SonarQube und ESLint eingesetzt, um Code-Smells und Bug-Patterns frühzeitig zu identifizieren. |
+| Statische Code-Analyse- Formatierung | Als Tool zur einheitlichen Code-Formatierung wird Prettier verwendet. Dies gewährleistet eine konsistente und gut lesbare Formatierung des Codes. |
+| Architekturtests | Zur Sicherstellung der Architekturrichtlinien wird das Tool Dependency Cruiser eingesetzt. Es ermöglicht die Durchführung von Architekturtests, um sicherzustellen, dass die definierte Struktur der Software eingehalten wird. |
+| Git Hooks | Durch die Verwendung von Husky in Kombination mit lint-staged werden automatisch Git Hooks eingerichtet. Vor jedem Commit werden automatisch Auto-Fix-Operationen von Prettier und ESLint ausgeführt, um vermeidbare Formatierungsfehler sowie Code-Smells und Bug-Patterns zu beheben, bevor diese die Pipeline fehlschlagen lassen. |
+| Logging | Durch Logging wird es Entwicklern ermöglicht, Fehler nachzuverfolgen und zu analysieren. Durch die Verwendung von pino als Logger werden wichtige Informationen protokolliert, um die Fehlerdiagnose und -behebung zu erleichtern. |
 
 ## Sicherheit
 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
+| Statische Code-Analyse- Abhängigkeiten | |
 | Penetrationstests |  |
 
 ## Performance
