@@ -49,10 +49,10 @@ Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben 
 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
-| Statische Codeanalyse: Code-Smells und Bug-Patterns | Es werden die Tools SonarQube und ESLint eingesetzt, um Code-Smells und Bug-Patterns frühzeitig zu identifizieren. |
-| Statische Codeanalyse: Formatierung | Es wird das Tool Prettier verwendet, um eine konsistente und gut lesbare Formatierung des Codes zu gewährleisten. |
-| Architekturtests | Zur Sicherstellung der Architekturrichtlinien wird das Tool Dependency Cruiser eingesetzt. Es ermöglicht die Durchführung von Architekturtests, um sicherzustellen, dass die definierte Struktur der Software eingehalten wird. |
-| Git Hooks | Mithilfe von Husky und lint-staged werden beim Installieren der Abhängigkeiten Git Hooks eingerichtet. Durch die Git Hooks werden vor jedem Commit automatisch Auto-Fix-Operationen von Prettier und ESLint ausgeführt, um Formatierungsfehler sowie Code-Smells und Bug-Patterns zu beheben, bevor diese die Pipeline fehlschlagen lassen. |
+| Statische Codeanalyse: Code-Smells und Bug-Patterns | Code-Smells und Bug-Patterns führen u.a. zu einer höheren Komplexität und folglich zu einer geringeren Verständlichkeit des Quellcodes. Es werden deshalb die Tools SonarQube und ESLint eingesetzt, um Code-Smells und Bug-Patterns frühzeitig zu identifizieren und zu beheben. |
+| Statische Codeanalyse: Formatierung | Eine ungeeignete Formatierung erschwert die Lesbarkeit des Quellcodes. Aus diesem Grund wird das Tool Prettier verwendet, um eine konsistente und gut lesbare Formatierung zu gewährleisten. |
+| Architekturtests | Architekturvorgaben sollen die langfristige Wartbarkeit der Software sicherstellen. Das Tool Dependency Cruiser wird dazu verwendet, um die aktuelle Softwarestruktur mit den Architekturvorgaben abzugleichen und bei Abweichungen Alarm zu schlagen.|
+| Git Hooks | Mithilfe von Husky und lint-staged werden beim Installieren der Abhängigkeiten Git Hooks eingerichtet. Durch die Git Hooks werden vor jedem Commit automatisch Auto-Fix-Operationen von Prettier und ESLint ausgeführt, um Formatierungsfehler sowie Code-Smells und Bug-Patterns frühzeitig zu beheben. |
 | Logging | Logging ermöglicht es Entwicklern, Fehler nachzuverfolgen und zu analysieren. Durch die Verwendung von pino als Logger werden wichtige Informationen protokolliert, um die Fehlerdiagnose und -behebung zu erleichtern. |
 
 ## Sicherheit
