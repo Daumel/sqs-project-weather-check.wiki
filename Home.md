@@ -36,21 +36,37 @@ Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben 
 
 ## Funktionalität
 
-| Maßnahme | Erläuterung und Motivation |
+| Maßnahme | Erläuterung |
 | ------------- | ------------- |
 | Unit-Tests |  |
 | Integrationstests | |
 | End-to-End-Tests | |
 | Testen mit Produktionsdaten |  |
+| 80%-Coverage | |
+| Deployment-Preview | |
 
 ## Wartbarkeit
 
-| Maßnahme | Erläuterung und Motivation |
+| Maßnahme | Erläuterung |
 | ------------- | ------------- |
-| Unit-Tests |  |
-| Integrationstests | |
-| End-to-End-Tests | |
-| Testen mit Produktionsdaten |  |
+| Überprüfung - Code-Smells und Bug-Patterns |  |
+| Überprüfung - Abhängigkeiten | |
+| Überprüfung - Formatierung | |
+| Architekturtests |  |
+| Git Hooks |  |
+| Logging |  |
+
+## Sicherheit
+
+| Maßnahme | Erläuterung |
+| ------------- | ------------- |
+| Penetrationstests |  |
+
+## Performance
+
+| Maßnahme | Erläuterung |
+| ------------- | ------------- |
+| Stresstests |  |
 
 # Bausteinsicht
 
