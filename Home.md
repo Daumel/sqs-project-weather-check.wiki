@@ -66,7 +66,7 @@ Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben 
 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
-| Stresstests |  |
+| Stresstests | Stresstests ermöglichen die Überprüfung der Reaktionszeit der Anwendung unter erhöhter Last, um sicherzustellen, dass sie noch akzeptabel ist. Aufgrund der Nutzung einer eingeschränkten Version der OpenWeather API wird bewusst auf einen Stresstest gegen diese API verzichtet. Stattdessen wird ein Stresstest gegen die Planetscale-Datenbank durchgeführt. Hierbei kommt das Tool k6 zum Einsatz, um die Lastszenarien zu simulieren und die Performance der Anwendung zu analysieren. |
 
 # Bausteinsicht
 
