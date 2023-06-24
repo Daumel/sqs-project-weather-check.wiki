@@ -32,9 +32,17 @@ Das nachfolgende Kontextdiagramm veranschaulicht, wie _Weather Check_ in seine U
 
 # Lösungsstrategie
 
-Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben genannten Qualitätsziele sichergestellt werden sollen:
+## React und Next.js
+Es wurde entschieden, das JavaScript-Framework React in Kombination mit dem darauf aufbauenden Framework Next.js zu verwenden. Die Wahl von React wurde aufgrund bereits gesammelter Erfahrungen mit diesem Framework getroffen. Next.js wurde als ergänzendes Framework ausgewählt, da es zusätzliche Features bietet, welche die Entwicklung von Webanwendungen vereinfachen. Ein Beispiel für solche Features sind Serverless-Funktionen, mit denen API-Endpunkte leicht umgesetzt werden können. Next.js bietet darüber hinaus eine nahtlose Integration mit dem Hosting-Service Vercel, was das Deployment erleichtert.
 
-## Funktionalität
+## Serverless-Datenbank
+Für die Datenbanklösung wurde eine Serverless-Variante gewählt. Eine Serverless-Datenbank bietet den Vorteil, dass keine eigene Einrichtung eines Datenbankservers erforderlich ist und der Entwicklungsprozess dadurch an Effizienz gewinnt. Als Anbieter wurde "Planetscale" ausgewählt, da dieser eine kostenlose Nutzung ermöglicht.
+
+## Qualitätsmaßnahmen
+
+Dieser Abschnitt veranschaulicht, anhand welcher Maßnahmen die oben genannten Qualitätsziele sichergestellt werden sollen.
+
+### Funktionalität
 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
@@ -43,9 +51,9 @@ Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben 
 | End-to-End-Tests | End-to-End-Tests kommen zum Einsatz, um den reibungslosen Ablauf von Workflows sicherzustellen. Für diese Tests wird das Framework Cypress in Verbindung mit Cucumber verwendet. |
 | Testen mit Produktionsdaten | Die in der CI-Pipeline durchgeführten Integrations- und End-to-End-Tests verwenden Produktionsdaten, um die Testszenarien möglichst realitätsnah zu gestalten. Potenzielle Probleme, die nur in der Produktionsumgebung auftreten, können dadurch frühzeitig erkannt werden. |
 | Coverage-Vorgabe | Eine Coverage-Vorgabe stellt sicher, dass eine ausreichende Menge des Codes überprüft wird. Zur Berechnung der Coverage werden die mit Jest durchgeführten Unit- und Integrationstests herangezogen. |
-| Deployment-Preview |  Wenn ein Pull-Request gestellt wird, wird mithilfe der Plattform "Vercel" ein Deployment-Preview erzeugt. Dies ermöglicht es den Entwicklern, vor dem Merge zu überprüfen, ob die vorgenommenen Änderungen in der Deployment-Umgebung funktionieren. |
+| Deployment-Preview | Wenn ein Pull-Request gestellt wird, dann erzeugt Vercel ein Deployment-Preview und verlinkt dieses als Kommentar im Pull-Request. Mit einem Deployment-Preview kann überprüft werden, ob die vorgenommenen Änderungen auch in der Deployment-Umgebung funktionieren. |
 
-## Wartbarkeit
+### Wartbarkeit
 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
@@ -55,14 +63,14 @@ Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben 
 | Git Hooks | Mithilfe von Husky und lint-staged werden beim Installieren der Abhängigkeiten Git Hooks eingerichtet. Durch die Git Hooks werden vor jedem Commit automatisch Auto-Fix-Operationen von Prettier und ESLint ausgeführt, um Formatierungsfehler sowie Code-Smells und Bug-Patterns frühzeitig zu beheben. |
 | Logging | Logging ermöglicht es Entwicklern, Fehler nachzuverfolgen und zu analysieren. Durch die Verwendung von pino als Logger werden wichtige Informationen protokolliert, um die Fehlerdiagnose und -behebung zu erleichtern. |
 
-## Sicherheit
+### Sicherheit
 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
 | Statische Codeanalyse: Abhängigkeiten | In Projekten werden oftmals Module von Drittanbietern genutzt, die Schwachstellen aufweisen können. Um die Sicherheit von diesen Modulen sicherzustellen, wird das Tool Snyk eingesetzt. Es führt zum einen bei einem Pull-Request eine Überprüfung der hinzugefügten Abhängigkeiten durch. Zum anderen überprüft es täglich die Abhängigkeiten der gesamten Codebasis und stellt bei Bedarf einen Pull-Request. |
 | Penetrationstests | Penetrationstests decken Sicherheitslücken in der Software auf, die von potenziellen Angreifern ausgenutzt werden könnten. Das Tool ZED Attack Proxy wird im Projekt verwendet, um Sicherheitslücken in der Produktionsumgebung zu identifizieren und als GitHub-Issue zu hinterlegen. |
 
-## Performance
+### Performance
 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
@@ -88,21 +96,22 @@ In der nachfolgenden Tabelle wird beschrieben, wie die API-Endpunkte des Backend
 | Wetter-Checks anhand des Stadtnamens in der Datenbank löschen | DELETE | /api/weather-checks | name: Stadtname | - |
 | Wetter-Check in der Datenbank speichern | POST | /api/weather-check | - | name: Stadtname <br /> temp: Temperatur |
 
-# Architekturentscheidungen
-
-## Verwendung von React und Next.js
-Für die Entwicklung der Anwendung wurde entschieden, das JavaScript-Framework React in Kombination mit dem darauf aufbauenden Framework Next.js zu verwenden. Die Wahl von React wurde aufgrund bereits gesammelter Erfahrungen mit diesem Framework getroffen. Next.js wurde als ergänzendes Framework ausgewählt, da es zusätzliche Funktionen bietet, welche die Entwicklung von Webanwendungen vereinfachen. Dazu gehört u.a. die Möglichkeit, Backend-Code mit Serverless-Funktionen einfach umzusetzen. Next.js bietet darüber hinaus eine nahtlose Integration mit dem Hosting-Service Vercel, was den Deploymentprozess erleichtert.
-
-## Serverless-Datenbank
-Der Hauptvorteil einer Serverless-Datenbank liegt in der Zeitersparnis und Vereinfachung des Entwicklungsprozesses. Bei einer Serverless-Datenbank ist es schließlich nicht notwendig, sich um die Einrichtung eines Datenbank-Servers zu kümmern. Als Anbieter wurde "Planetscale" ausgewählt, da hier ein kostenloses Preismodell mit guten Bedingungen zur Verfügung steht.
-
 # Qualitätsanforderungen
 
 ## Qualitätsszenarien
 
-In diesem Abschnitt werden die Qualitätsziele und die dafür definierten Maßnahmen anhand von Qualitätsszenarien konkretisiert und verdeutlicht.
+In diesem Abschnitt werden die Qualitätsziele anhand von Qualitätsszenarien konkretisiert und verdeutlicht.
 
-| Zugehöriges Qualitätsziel | Qualitätsszenario | Beschreibung |
+| Qualitätsziel | Qualitätsszenario | Beschreibung |
 | ------------- | ------------- | ------------- |
+| Querschnitt | Erfolgreicher Check-Code-Quality Job | Der nächtlich ausgeführte [Check-Code-Quality](https://github.com/Daumel/sqs-project-weather-check/actions/workflows/check-code-quality.yml) Job läuft erfolgreich durch. |
+| Querschnitt | Erfolgreicher Check-Deployment Job | Der nächtlich ausgeführte [Check-Deployment](https://github.com/Daumel/sqs-project-weather-check/actions/workflows/check-deployment.yml) Job läuft erfolgreich durch. |
+| Funktionalität  | Korrektes Verhalten | Die Anwendung verhält sich entsprechend der mit Gherkin definierten [Anwenderszenarien](https://github.com/Daumel/sqs-project-weather-check/blob/main/__tests__/e2e/features/weatherCheck.feature).|
 | Funktionalität | Coverage | Die Line-Coverage der von Jest durchgeführten Unit- und Integrationstests beträgt mindestens 80%. |
+| Wartbarkeit | Verständliche Architekturdokumentation | Ein Entwickler möchte die Vorschläge für Städte alphabetisch sortiert anzeigen lassen. Mithilfe des Komponentendiagramms kann er innerhalb weniger Minuten erkennen, in welcher Datei er die erforderlichen Anpassungen vornehmen muss. |
+| Wartbarkeit | Verständliche Architekturdokumentation | Ein Entwickler möchte die API-Endpunkte der Anwendung anpassen. Mithilfe des Komponentendiagramms kann er innerhalb weniger Minuten erkennen, in welchen Dateien er die erforderlichen Anpassungen vornehmen muss. |
+| Wartbarkeit | Verständliche Logs | Ein Benutzer beschwert sich, dass bei der Eingabe eines Suchbegriffs keine Städte erscheinen. Anhand der Analyse der Logs kann ein Entwickler schnell erkennen, ob dies durch fehlerhafte Anfragen gegen die OpenWeather API verursacht wird. |
+| Sicherheit | Keine offenen Pull-Requests von Snyk | Alle von Snyk gestellten Pull-Requests werden innerhalb von 10 Werktagen einer Überprüfung unterzogen und bei fehlenden Vetos gemergt. Hinweis: Um die Features des Projekts zu demonstrieren, bleibt ein von Snyk gestellter Pull-Request offen. |
+| Sicherheit | Keine offenen Issues von ZAP | Ein von dem ZED Attack Proxy erstelltes Issue wird innerhalb von 10 Werktagen einer Überprüfung unterzogen und bei bei fehlenden Vetos behoben. Hinweis: Um die Features des Projekts zu demonstrieren, bleibt das von ZAP erstellte Issue offen. |
 | Performance | Antwortzeit | Das System bearbeitet selbst bei hoher Last eine Datenbankabfrage innerhalb einer dreiviertel Sekunde. |
+
