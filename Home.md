@@ -28,7 +28,7 @@ Die Auswahl der Qualitätsziele orientiert sich an dem Qualitätsmodell der ISO/
 
 Das nachfolgende Kontextdiagramm veranschaulicht, wie _Weather Check_ in seine Umgebung eingebettet ist:
 
-![Kontextdiagramm](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/a61ea74c-ff73-44ff-9172-26216ad7ed43)
+![Kontextdiagramm vpd](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/6c639238-410c-4aa9-b666-9fcaba24b58e)
 
 # Lösungsstrategie
 
