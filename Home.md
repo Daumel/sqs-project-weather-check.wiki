@@ -96,9 +96,7 @@ In der nachfolgenden Tabelle wird beschrieben, wie die API-Endpunkte des Backend
 | Wetter-Checks anhand des Stadtnamens in der Datenbank löschen | DELETE | /api/weather-checks | name: Stadtname | - |
 | Wetter-Check in der Datenbank speichern | POST | /api/weather-check | - | name: Stadtname <br /> temp: Temperatur |
 
-# Qualitätsanforderungen
-
-## Qualitätsszenarien
+# Qualitätsszenarien
 
 In diesem Abschnitt werden die Qualitätsziele anhand von Qualitätsszenarien konkretisiert und verdeutlicht.
 
