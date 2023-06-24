@@ -60,13 +60,13 @@ Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
 | Statische Codeanalyse: Abhängigkeiten | In Projekten werden oftmals Module von Drittanbietern genutzt, die Schwachstellen aufweisen können. Um die Sicherheit von diesen Modulen sicherzustellen, wird das Tool Snyk eingesetzt. Es führt zum einen bei einem Pull-Request eine Überprüfung der hinzugefügten Abhängigkeiten durch. Zum anderen überprüft es täglich die Abhängigkeiten der gesamten Codebasis und stellt bei Bedarf einen Pull-Request. |
-| Penetrationstests | Penetrationstests decken Sicherheitslücken in der Software auf, die von potenziellen Angreifern ausgenutzt werden könnten. Das Tool ZED Attack Proxy wird im Projekt verwendet, um Sicherheitslücken in der Produktionsumgebung zu identifizieren und bei dem Issues-Tab zu hinterlegen. |
+| Penetrationstests | Penetrationstests decken Sicherheitslücken in der Software auf, die von potenziellen Angreifern ausgenutzt werden könnten. Das Tool ZED Attack Proxy wird im Projekt verwendet, um Sicherheitslücken in der Produktionsumgebung zu identifizieren und als GitHub-Issue zu hinterlegen. |
 
 ## Performance
 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
-| Stresstests | Stresstests ermöglichen die Überprüfung der Reaktionszeit der Anwendung unter erhöhter Last, um sicherzustellen, dass sie noch akzeptabel ist. Aufgrund der Nutzung einer eingeschränkten Version der OpenWeather API wird bewusst auf einen Stresstest gegen diese API verzichtet. Stattdessen wird ein Stresstest gegen die Planetscale-Datenbank durchgeführt. Hierbei kommt das Tool k6 zum Einsatz, um die Lastszenarien zu simulieren und die Performance der Anwendung zu analysieren. |
+| Stresstests | Stresstests ermöglichen die Überprüfung der Reaktionszeit der Anwendung unter erhöhter Last. Aufgrund der Nutzung einer eingeschränkten Version der OpenWeather API wird bewusst auf einen Stresstest gegen diese API verzichtet. Stattdessen wird ein Stresstest gegen die Planetscale-Datenbank durchgeführt. Hierbei kommt das Tool k6 zum Einsatz, um die Lastszenarien zu simulieren und die Performance der Anwendung zu analysieren. |
 
 # Bausteinsicht
 
