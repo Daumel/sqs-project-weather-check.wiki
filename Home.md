@@ -104,8 +104,8 @@ In diesem Abschnitt werden die Qualitätsziele anhand von Qualitätsszenarien ko
 
 | Qualitätsziel | Qualitätsszenario | Beschreibung |
 | ------------- | ------------- | ------------- |
-| Querschnitt | Erfolgreicher Check-Code-Quality Job | Der nächtlich ausgeführte [Check-Code-Quality](https://github.com/Daumel/sqs-project-weather-check/actions/workflows/check-code-quality.yml) Job läuft erfolgreich durch. |
-| Querschnitt | Erfolgreicher Check-Deployment Job | Der nächtlich ausgeführte [Check-Deployment](https://github.com/Daumel/sqs-project-weather-check/actions/workflows/check-deployment.yml) Job läuft erfolgreich durch. |
+| Querschnitt | Erfolgreicher Check-Code-Quality Job | Der nächtlich ausgeführte [Check-Code-Quality Job](https://github.com/Daumel/sqs-project-weather-check/actions/workflows/check-code-quality.yml) läuft erfolgreich durch. |
+| Querschnitt | Erfolgreicher Check-Deployment Job | Der nächtlich ausgeführte [Check-Deployment Job](https://github.com/Daumel/sqs-project-weather-check/actions/workflows/check-deployment.yml) läuft erfolgreich durch. |
 | Funktionalität  | Korrektes Verhalten | Die Anwendung verhält sich entsprechend der mit Gherkin definierten [Anwenderszenarien](https://github.com/Daumel/sqs-project-weather-check/blob/main/__tests__/e2e/features/weatherCheck.feature).|
 | Funktionalität | Coverage | Die Line-Coverage der von Jest durchgeführten Unit- und Integrationstests beträgt mindestens 80%. |
 | Wartbarkeit | Verständliche Architekturdokumentation | Ein Entwickler möchte die Vorschläge für Städte alphabetisch sortiert anzeigen lassen. Mithilfe des Komponentendiagramms kann er innerhalb weniger Minuten erkennen, in welcher Datei er die erforderlichen Anpassungen vornehmen muss. |
