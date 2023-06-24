@@ -42,7 +42,7 @@ Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben 
 | Integrationstests | Integrationstests ermöglichen es, das Zusammenspiel verschiedener Komponenten zu überprüfen. Jest wird hier ebenfalls als Framework verwendet, um eine einheitliche Testumgebung für Unit- und Integrationstests zu schaffen. |
 | End-to-End-Tests | End-to-End-Tests kommen zum Einsatz, um den reibungslosen Ablauf von Workflows sicherzustellen. Für diese Tests wird das Framework Cypress in Verbindung mit Cucumber verwendet. |
 | Testen mit Produktionsdaten | Die in der CI-Pipeline durchgeführten Integrations- und End-to-End-Tests verwenden Produktionsdaten, um die Testszenarien möglichst realitätsnah zu gestalten. Potenzielle Probleme, die nur in der Produktionsumgebung auftreten, können dadurch frühzeitig erkannt werden. |
-| 80%-Line-Coverage | Die 80%-Line-Coverage Vorgabe stellt sicher, dass eine ausreichende Menge des Codes überprüft wird. Zur Berechnung der Coverage werden die mit Jest durchgeführten Unit- und Integrationstests herangezogen. |
+| Coverage-Vorgabe | Eine Coverage-Vorgabe stellt sicher, dass eine ausreichende Menge des Codes überprüft wird. Zur Berechnung der Coverage werden die mit Jest durchgeführten Unit- und Integrationstests herangezogen. |
 | Deployment-Preview | Wenn ein Pull-Request gestellt wird, wird mithilfe der Plattform "Vercel" ein Deployment-Preview erzeugt. Dies ermöglicht es den Entwicklern, vor dem Merge zu überprüfen, ob die vorgenommenen Änderungen in der Deployment-Umgebung funktionieren. |
 
 ## Wartbarkeit
@@ -98,66 +98,7 @@ Der Hauptvorteil einer Serverless-Datenbank liegt in der Zeitersparnis und Verei
 
 # Qualitätsanforderungen
 
-<div class="formalpara-title">
-
-**Inhalt**
-
-</div>
-
-Dieser Abschnitt enthält möglichst alle Qualitätsanforderungen als
-Qualitätsbaum mit Szenarien. Die wichtigsten davon haben Sie bereits in
-Abschnitt 1.2 (Qualitätsziele) hervorgehoben.
-
-Nehmen Sie hier auch Qualitätsanforderungen geringerer Priorität auf,
-deren Nichteinhaltung oder -erreichung geringe Risiken birgt.
-
-<div class="formalpara-title">
-
-**Motivation**
-
-</div>
-
-Weil Qualitätsanforderungen die Architekturentscheidungen oft maßgeblich
-beeinflussen, sollten Sie die für Ihre Stakeholder relevanten
-Qualitätsanforderungen kennen, möglichst konkret und operationalisiert.
-
-<div class="formalpara-title">
-
-**Weiterführende Informationen**
-
-</div>
-
-Siehe [Qualitätsanforderungen](https://docs.arc42.org/section-10/) in
-der online-Dokumentation (auf Englisch!).
-
-## Qualitätsbaum
-
-<div class="formalpara-title">
-
-**Inhalt**
-
-</div>
-
-Der Qualitätsbaum (à la ATAM) mit Qualitätsszenarien an den Blättern.
-
-<div class="formalpara-title">
-
-**Motivation**
-
-</div>
-
-Die mit Prioritäten versehene Baumstruktur gibt Überblick über
-die — oftmals zahlreichen — Qualitätsanforderungen.
-
--   Baumartige Verfeinerung des Begriffes „Qualität“, mit „Qualität“
-    oder „Nützlichkeit“ als Wurzel.
-
--   Mindmap mit Qualitätsoberbegriffen als Hauptzweige
-
-In jedem Fall sollten Sie hier Verweise auf die Qualitätsszenarien des
-folgenden Abschnittes aufnehmen.
-
-## Qualitätsszenarien
+Im Folgenden werden die Qualitätsszenarien aufgelistet:
 
 <div class="formalpara-title">
 
@@ -205,74 +146,3 @@ diskutierbaren und nachprüfbaren Szenarien.
 </div>
 
 Entweder tabellarisch oder als Freitext.
-
-# Risiken und technische Schulden
-
-<div class="formalpara-title">
-
-**Inhalt**
-
-</div>
-
-Eine nach Prioritäten geordnete Liste der erkannten Architekturrisiken
-und/oder technischen Schulden.
-
-> Risikomanagement ist Projektmanagement für Erwachsene.
->
-> —  Tim Lister Atlantic Systems Guild
-
-Unter diesem Motto sollten Sie Architekturrisiken und/oder technische
-Schulden gezielt ermitteln, bewerten und Ihren Management-Stakeholdern
-(z.B. Projektleitung, Product-Owner) transparent machen.
-
-<div class="formalpara-title">
-
-**Form**
-
-</div>
-
-Liste oder Tabelle von Risiken und/oder technischen Schulden, eventuell
-mit vorgeschlagenen Maßnahmen zur Risikovermeidung, Risikominimierung
-oder dem Abbau der technischen Schulden.
-
-Siehe [Risiken und technische
-Schulden](https://docs.arc42.org/section-11/) in der
-online-Dokumentation (auf Englisch!).
-
-# Glossar
-
-<div class="formalpara-title">
-
-**Inhalt**
-
-</div>
-
-Die wesentlichen fachlichen und technischen Begriffe, die Stakeholder im
-Zusammenhang mit dem System verwenden.
-
-Nutzen Sie das Glossar ebenfalls als Übersetzungsreferenz, falls Sie in
-mehrsprachigen Teams arbeiten.
-
-<div class="formalpara-title">
-
-**Motivation**
-
-</div>
-
-Sie sollten relevante Begriffe klar definieren, so dass alle Beteiligten
-
--   diese Begriffe identisch verstehen, und
-
--   vermeiden, mehrere Begriffe für die gleiche Sache zu haben.
-
-Zweispaltige Tabelle mit \<Begriff> und \<Definition>.
-
-Eventuell weitere Spalten mit Übersetzungen, falls notwendig.
-
-Siehe [Glossar](https://docs.arc42.org/section-12/) in der
-online-Dokumentation (auf Englisch!).
-
-| Begriff        | Definition        |
-|----------------|-------------------|
-| *\<Begriff-1>* | *\<Definition-1>* |
-| *\<Begriff-2*  | *\<Definition-2>* |
