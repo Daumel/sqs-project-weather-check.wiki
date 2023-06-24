@@ -94,7 +94,7 @@ In der nachfolgenden Tabelle wird beschrieben, wie die API-Endpunkte des Backend
 Für die Entwicklung der Anwendung wurde entschieden, das JavaScript-Framework React in Kombination mit dem darauf aufbauenden Framework Next.js zu verwenden. Die Wahl von React wurde aufgrund bereits gesammelter Erfahrungen mit diesem Framework getroffen. Next.js wurde als ergänzendes Framework ausgewählt, da es zusätzliche Funktionen bietet, welche die Entwicklung von Webanwendungen vereinfachen. Dazu gehört u.a. die Möglichkeit, Backend-Code mit Serverless-Funktionen einfach umzusetzen. Next.js bietet darüber hinaus eine nahtlose Integration mit dem Hosting-Service Vercel, was den Deploymentprozess erleichtert.
 
 ## Serverless-Datenbank
-Für die Anwendung wurde die Entscheidung getroffen, eine Serverless-Datenbank zu verwenden. Der Hauptvorteil dieser Entscheidung liegt in der erheblichen Zeitersparnis und Vereinfachung des Entwicklungsprozesses. Bei einer Serverless-Datenbank müssen wir uns nicht um die Einrichtung von Servern kümmern. Als Anbieter wurde "Planetscale" ausgewählt, da er ein kostenloses Preismodell mit guten Bedingungen anbietet.
+Der Hauptvorteil einer Serverless-Datenbank liegt in der Zeitersparnis und Vereinfachung des Entwicklungsprozesses. Bei einer Serverless-Datenbank ist es schließlich nicht notwendig, sich um die Einrichtung eines Datenbank-Servers zu kümmern. Als Anbieter wurde "Planetscale" ausgewählt, da hier ein kostenloses Preismodell mit guten Bedingungen zur Verfügung steht.
 
 # Qualitätsanforderungen
 
