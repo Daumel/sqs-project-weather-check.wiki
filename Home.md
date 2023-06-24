@@ -43,13 +43,13 @@ Die folgenden Unterkapitel veranschaulichen, anhand welcher Maßnahmen die oben 
 | End-to-End-Tests | End-to-End-Tests kommen zum Einsatz, um den reibungslosen Ablauf von Workflows sicherzustellen. Für diese Tests wird das Framework Cypress in Verbindung mit Cucumber verwendet. |
 | Testen mit Produktionsdaten | Die in der CI-Pipeline durchgeführten Integrations- und End-to-End-Tests verwenden Produktionsdaten, um die Testszenarien möglichst realitätsnah zu gestalten. Potenzielle Probleme, die nur in der Produktionsumgebung auftreten, können dadurch frühzeitig erkannt werden. |
 | Coverage-Vorgabe | Eine Coverage-Vorgabe stellt sicher, dass eine ausreichende Menge des Codes überprüft wird. Zur Berechnung der Coverage werden die mit Jest durchgeführten Unit- und Integrationstests herangezogen. |
-| Deployment-Preview | Wenn ein Pull-Request gestellt wird, wird mithilfe der Plattform "Vercel" ein Deployment-Preview erzeugt. Dies ermöglicht es den Entwicklern, vor dem Merge zu überprüfen, ob die vorgenommenen Änderungen in der Deployment-Umgebung funktionieren. |
+| Deployment-Preview |  Wenn ein Pull-Request gestellt wird, wird mithilfe der Plattform "Vercel" ein Deployment-Preview erzeugt. Dies ermöglicht es den Entwicklern, vor dem Merge zu überprüfen, ob die vorgenommenen Änderungen in der Deployment-Umgebung funktionieren. |
 
 ## Wartbarkeit
 
 | Maßnahme | Erläuterung |
 | ------------- | ------------- |
-| Statische Codeanalyse: Code-Smells und Bug-Patterns | Code-Smells und Bug-Patterns führen u.a. zu einer höheren Komplexität und folglich zu einer geringeren Verständlichkeit des Quellcodes. Es werden deshalb die Tools SonarQube und ESLint eingesetzt, um Code-Smells und Bug-Patterns frühzeitig zu identifizieren und zu beheben. |
+| Statische Codeanalyse: Code-Smells und Bug-Patterns | Code-Smells und Bug-Patterns führen u.a. zu einer höheren Komplexität und folglich zu einer geringeren Verständlichkeit des Quellcodes. Es werden deshalb die Tools SonarQube und ESLint eingesetzt, um Code-Smells und Bug-Patterns frühzeitig zu identifizieren und zu beheben. Von ESLint erkannte Probleme werden dabei in SonarQube angezeigt und im Quality Gate der CI-Pipeline mitberücksichtigt. |
 | Statische Codeanalyse: Formatierung | Eine ungeeignete Formatierung erschwert die Lesbarkeit des Quellcodes. Aus diesem Grund wird das Tool Prettier verwendet, um eine konsistente und gut lesbare Formatierung zu gewährleisten. |
 | Architekturtests | Architekturvorgaben sollen die langfristige Wartbarkeit der Software sicherstellen. Das Tool Dependency Cruiser wird dazu verwendet, um die aktuelle Softwarestruktur mit den Architekturvorgaben abzugleichen und bei Abweichungen Alarm zu schlagen.|
 | Git Hooks | Mithilfe von Husky und lint-staged werden beim Installieren der Abhängigkeiten Git Hooks eingerichtet. Durch die Git Hooks werden vor jedem Commit automatisch Auto-Fix-Operationen von Prettier und ESLint ausgeführt, um Formatierungsfehler sowie Code-Smells und Bug-Patterns frühzeitig zu beheben. |
@@ -98,51 +98,11 @@ Der Hauptvorteil einer Serverless-Datenbank liegt in der Zeitersparnis und Verei
 
 # Qualitätsanforderungen
 
-Im Folgenden werden die Qualitätsszenarien aufgelistet:
+## Qualitätsszenarien
 
-<div class="formalpara-title">
+In diesem Abschnitt werden die Qualitätsziele und die dafür definierten Maßnahmen anhand von Qualitätsszenarien konkretisiert und verdeutlicht.
 
-**Inhalt**
-
-</div>
-
-Konkretisierung der (in der Praxis oftmals vagen oder impliziten)
-Qualitätsanforderungen durch (Qualitäts-)Szenarien.
-
-Diese Szenarien beschreiben, was beim Eintreffen eines Stimulus auf ein
-System in bestimmten Situationen geschieht.
-
-Wesentlich sind zwei Arten von Szenarien:
-
--   Nutzungsszenarien (auch bekannt als Anwendungs- oder
-    Anwendungsfallszenarien) beschreiben, wie das System zur Laufzeit
-    auf einen bestimmten Auslöser reagieren soll. Hierunter fallen auch
-    Szenarien zur Beschreibung von Effizienz oder Performance. Beispiel:
-    Das System beantwortet eine Benutzeranfrage innerhalb einer Sekunde.
-
--   Änderungsszenarien beschreiben eine Modifikation des Systems oder
-    seiner unmittelbaren Umgebung. Beispiel: Eine zusätzliche
-    Funktionalität wird implementiert oder die Anforderung an ein
-    Qualitätsmerkmal ändert sich.
-
-<div class="formalpara-title">
-
-**Motivation**
-
-</div>
-
-Szenarien operationalisieren Qualitätsanforderungen und machen deren
-Erfüllung mess- oder entscheidbar.
-
-Insbesondere wenn Sie die Qualität Ihrer Architektur mit Methoden wie
-ATAM überprüfen wollen, bedürfen die in Abschnitt 1.2 genannten
-Qualitätsziele einer weiteren Präzisierung bis auf die Ebene von
-diskutierbaren und nachprüfbaren Szenarien.
-
-<div class="formalpara-title">
-
-**Form**
-
-</div>
-
-Entweder tabellarisch oder als Freitext.
+| Zugehöriges Qualitätsziel | Qualitätsszenario | Beschreibung |
+| ------------- | ------------- | ------------- |
+| Funktionalität | Coverage | Die Line-Coverage der von Jest durchgeführten Unit- und Integrationstests beträgt mindestens 80%. |
+| Performance | Antwortzeit | Das System bearbeitet selbst bei hoher Last eine Datenbankabfrage innerhalb einer dreiviertel Sekunde. |
