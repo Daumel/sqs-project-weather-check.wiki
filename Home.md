@@ -87,12 +87,6 @@ Das nachfolgende Diagramm zeigt die Unterteilung der Anwendung in ihre einzelnen
 
 ![Komponentendiagramm vpd](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/9bc6c678-0b12-4af0-a583-b441ceed6d32)
 
-## Abhängigkeitsgraph
-
-Der nachfolgende Abhängigkeitsgraph stellt die Beziehungen zwischen den Modulen detailliert dar:
-
-![dependency-graph](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/078a382c-0219-4b27-9b23-1de4b09d995d)
-
 ## API-Endpunkte des Backends
 
 In der nachfolgenden Tabelle wird beschrieben, wie die API-Endpunkte des Backends angesprochen werden können. Konkrete Beispiele für API-Aufrufe sind in dem Repository unter [__tests__/sample_calls](https://github.com/Daumel/sqs-project-weather-check/tree/main/__tests__) zu finden.
@@ -105,8 +99,18 @@ In der nachfolgenden Tabelle wird beschrieben, wie die API-Endpunkte des Backend
 | Wetter-Checks anhand des Ortnamens in der Datenbank löschen | DELETE | /api/weather-checks | name: Ortsname | - |
 | Wetter-Check in der Datenbank speichern | POST | /api/weather-check | - | name: Ortsname <br /> temp: Temperatur |
 
+## Abhängigkeitsgraph
+
+Der nachfolgende Abhängigkeitsgraph stellt die Beziehungen zwischen den Modulen detailliert dar:
+
+![dependency-graph](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/078a382c-0219-4b27-9b23-1de4b09d995d)
+
 # Architekturentscheidungen
 
+## Ordnerstruktur
+Für die Strukturierung des Next.js-Projekts wurde die Ordnerstruktur gewählt, die auch im Abhängigkeitsgraphen dargestellt ist. Der Aufbau, bestehend aus den Hauptordnern _components_, _pages_ und _styles_, folgt den Best Practices von Next.js und ist in vielen öffentlich einsehbaren Repositories zu finden. Ein solches Beispiel ist [briOS](https://github.com/brianlovin/briOS).
+
+Der _components_-Ordner enthält die Frontend-React-Komponenten der Anwendung. Diese Komponenten sind die Bausteine der UI und können beliebige Elemente umfassen, von einzelnen Bedienelementen bis hin zu komplexen Modulen. Im _pages/api_-Ordner sind die Backend-Handler von Next.js für die API-Routen untergebracht. Hier befinden sich Funktionen, die API-Anfragen bearbeiten und entsprechende Antworten liefern. Der _styles_-Ordner enthält schließlich alle CSS-Dateien, die zur Darstellung der UI verwendet werden.
 
 # Qualitätsszenarien
 
