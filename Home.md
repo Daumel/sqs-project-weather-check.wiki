@@ -35,6 +35,9 @@ Das nachfolgende Kontextdiagramm veranschaulicht, wie _Weather Check_ in seine U
 ## React und Next.js
 Es wurde entschieden, das JavaScript-Framework React in Kombination mit dem darauf aufbauenden Framework Next.js zu verwenden. Die Wahl von React wurde aufgrund bereits gesammelter Erfahrungen mit diesem Framework getroffen. Next.js wurde als ergänzendes Framework ausgewählt, da es zusätzliche Features bietet, welche die Entwicklung von Webanwendungen vereinfachen. Ein Beispiel für solche Features sind Serverless-Funktionen, mit denen API-Endpunkte leicht umgesetzt werden können. Next.js bietet darüber hinaus eine nahtlose Integration mit dem Hosting-Service Vercel, was das Deployment erleichtert.
 
+## Continuous Deployment
+Im Rahmen der Deployment-Strategie wurde die Entscheidung getroffen, dass bei jedem Push auf den Main-Branch direkt ein Deployment erfolgt. Diese Wahl stützt sich auf zwei Faktoren. Erstens bietet der Workflow, der durch einen Pull-Request ausgelöst wird, eine gründliche Überprüfung der Codequalität. Zusammen mit einem Code-Review durch einen anderen Entwickler ist es sehr wahrscheinlich, dass keine ernsthaften Probleme übersehen werden. Zweitens bietet Vercel eine einfache Möglichkeit für einen sofortigen Rollback. Im Falle unvorhergesehener Fehler oder Probleme nach dem Deployment, kann mit nur einem Klick auf die vorherige Version zurückgegriffen werden.
+
 ## Serverless-Datenbank
 Für die Datenbanklösung wurde eine Serverless-Variante gewählt. Eine Serverless-Datenbank bietet den Vorteil, dass keine eigene Einrichtung eines Datenbankservers erforderlich ist und der Entwicklungsprozess dadurch an Effizienz gewinnt. Als Anbieter wurde "Planetscale" ausgewählt, da dieser eine kostenlose Nutzung ermöglicht.
 
@@ -84,6 +87,12 @@ Das nachfolgende Diagramm zeigt die Unterteilung der Anwendung in ihre einzelnen
 
 ![Komponentendiagramm vpd](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/9bc6c678-0b12-4af0-a583-b441ceed6d32)
 
+## Abhängigkeitsgraph
+
+Der nachfolgende Abhängigkeitsgraph stellt die Beziehungen zwischen den Modulen detailliert dar:
+
+![dependency-graph](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/078a382c-0219-4b27-9b23-1de4b09d995d)
+
 ## API-Endpunkte des Backends
 
 In der nachfolgenden Tabelle wird beschrieben, wie die API-Endpunkte des Backends angesprochen werden können. Konkrete Beispiele für API-Aufrufe sind in dem Repository unter [__tests__/sample_calls](https://github.com/Daumel/sqs-project-weather-check/tree/main/__tests__) zu finden.
@@ -95,6 +104,9 @@ In der nachfolgenden Tabelle wird beschrieben, wie die API-Endpunkte des Backend
 | In der Datenbank gespeicherte Wetter-Checks abrufen | GET | /api/weather-checks | - | - |
 | Wetter-Checks anhand des Ortnamens in der Datenbank löschen | DELETE | /api/weather-checks | name: Ortsname | - |
 | Wetter-Check in der Datenbank speichern | POST | /api/weather-check | - | name: Ortsname <br /> temp: Temperatur |
+
+# Architekturentscheidungen
+
 
 # Qualitätsszenarien
 
