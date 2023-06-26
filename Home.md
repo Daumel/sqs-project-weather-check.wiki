@@ -90,11 +90,11 @@ In der nachfolgenden Tabelle wird beschrieben, wie die API-Endpunkte des Backend
 
 | Zweck | Request-Methode | URL | Query-Parameter | Body |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Wetterdaten anhand des Längen- und Breitengrads abrufen | GET | /api/api-forecast | name: Ortname <br /> lat: Breitengrad <br /> lon: Längengrad | - |
+| Wetterdaten anhand des Längen- und Breitengrads abrufen | GET | /api/api-forecast | name: Ortsname <br /> lat: Breitengrad <br /> lon: Längengrad | - |
 | Städte anhand eines Suchbegriffes abrufen | GET | /api/api-search-options | term: Suchbegriff | - |
 | In der Datenbank gespeicherte Wetter-Checks abrufen | GET | /api/weather-checks | - | - |
-| Wetter-Checks anhand des Ortnamens in der Datenbank löschen | DELETE | /api/weather-checks | name: Ortname | - |
-| Wetter-Check in der Datenbank speichern | POST | /api/weather-check | - | name: Ortname <br /> temp: Temperatur |
+| Wetter-Checks anhand des Ortnamens in der Datenbank löschen | DELETE | /api/weather-checks | name: Ortsname | - |
+| Wetter-Check in der Datenbank speichern | POST | /api/weather-check | - | name: Ortsname <br /> temp: Temperatur |
 
 # Qualitätsszenarien
 
