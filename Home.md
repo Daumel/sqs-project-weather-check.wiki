@@ -4,14 +4,14 @@
 
 Das Projekt [sqs-project-weather-check](https://github.com/Daumel/sqs-project-weather-check) entstand im Rahmen des Moduls "Software-Qualitätssicherung" der Technischen Hochschule Rosenheim. Die Aufgabe bestand darin, eine Anwendung in .NET, Java oder TypeScript zu entwickeln und die Qualität mit State-of-the-Art Maßnahmen sicherzustellen.
 
-Bei der für das Projekt gewählten Anwendung handelt es sich um eine mit TypeScript entwickelte Wetter-App namens _Weather Check_. Ihre Hauptfunktionalität ist es, die aktuelle Temperatur für einen von dem Benutzer ausgewähltes Gebiet abzurufen. Doch _Weather Check_ bietet mehr als das. Es verfügt über eine Reihe von API-Endpunkten, die eine programmatische Interaktion mit den bereitgestellten Daten ermöglichen. Diese Endpunkte bieten folgende Funktionen:
-* Abruf von Gebieten anhand eines Suchbegriffes
+Bei der für das Projekt gewählten Anwendung handelt es sich um eine mit TypeScript entwickelte Wetter-App namens _Weather Check_. Ihre Hauptfunktionalität ist es, die aktuelle Temperatur für einen von dem Benutzer ausgewählten Ort abzurufen. Doch _Weather Check_ bietet mehr als das. Es verfügt über eine Reihe von API-Endpunkten, die eine programmatische Interaktion mit den bereitgestellten Daten ermöglichen. Diese Endpunkte bieten folgende Funktionen:
+* Abruf von Orten anhand eines Suchbegriffes
 * Abruf von Wetterdaten anhand des Längen- und Breitengrads
 * Abruf von Wetter-Checks
 * Hinzufügen von Wetter-Checks
-* Löschen von Wetter-Checks anhand des Gebietnamens
+* Löschen von Wetter-Checks anhand des Ortnamens
 
-Unter einem Wetter-Check ist in diesem Kontext ein Datenbankeintrag zu verstehen. Er repräsentiert eine in der Anwendung stattgefundene Wetterabfrage und enthält u.a. den Namen des Gebiets und die zum Zeitpunkt der Abfrage gemessene Temperatur.
+Unter einem Wetter-Check ist in diesem Kontext ein Datenbankeintrag zu verstehen. Er repräsentiert eine in der Anwendung stattgefundene Wetterabfrage und enthält u.a. den Namen des Orts und die zum Zeitpunkt der Abfrage gemessene Temperatur.
 
 ## Qualitätsziele
 
@@ -90,11 +90,11 @@ In der nachfolgenden Tabelle wird beschrieben, wie die API-Endpunkte des Backend
 
 | Zweck | Request-Methode | URL | Query-Parameter | Body |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Wetterdaten anhand des Längen- und Breitengrads abrufen | GET | /api/api-forecast | name: Gebietname <br /> lat: Breitengrad <br /> lon: Längengrad | - |
+| Wetterdaten anhand des Längen- und Breitengrads abrufen | GET | /api/api-forecast | name: Ortname <br /> lat: Breitengrad <br /> lon: Längengrad | - |
 | Städte anhand eines Suchbegriffes abrufen | GET | /api/api-search-options | term: Suchbegriff | - |
 | In der Datenbank gespeicherte Wetter-Checks abrufen | GET | /api/weather-checks | - | - |
-| Wetter-Checks anhand des Gebietnamens in der Datenbank löschen | DELETE | /api/weather-checks | name: Gebietname | - |
-| Wetter-Check in der Datenbank speichern | POST | /api/weather-check | - | name: Gebietname <br /> temp: Temperatur |
+| Wetter-Checks anhand des Ortnamens in der Datenbank löschen | DELETE | /api/weather-checks | name: Ortname | - |
+| Wetter-Check in der Datenbank speichern | POST | /api/weather-check | - | name: Ortname <br /> temp: Temperatur |
 
 # Qualitätsszenarien
 
