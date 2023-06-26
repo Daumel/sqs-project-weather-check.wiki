@@ -28,7 +28,7 @@ Die Auswahl der Qualitätsziele orientiert sich an dem Qualitätsmodell der ISO/
 
 Das nachfolgende Kontextdiagramm veranschaulicht, wie _Weather Check_ in seine Umgebung eingebettet ist:
 
-![Kontextdiagramm vpd](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/6c639238-410c-4aa9-b666-9fcaba24b58e)
+![Kontextdiagramm](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/b7d5db85-3f62-4f65-b433-1814301b015b)
 
 # Lösungsstrategie
 
@@ -82,7 +82,7 @@ Dieser Abschnitt veranschaulicht, anhand welcher Maßnahmen die oben genannten Q
 
 Das nachfolgende Diagramm zeigt die Unterteilung der Anwendung in ihre einzelnen Komponenten auf:
 
-![Komponentendiagramm vpd](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/e97d4000-5574-47bf-abbf-6482e990345c)
+![Komponentendiagramm vpd](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/9bc6c678-0b12-4af0-a583-b441ceed6d32)
 
 ## API-Endpunkte des Backends
 
