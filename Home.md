@@ -119,7 +119,7 @@ Der Job 'check-code-quality' führt Integrations- und End-to-End-Tests aus. Bevo
 
 Die Entscheidung für dieses Vorgehen beruht auf der möglichen Wiederverwendbarkeit des 'create-database-branch' Jobs. Ein mögliches Szenario könnte sein, dass Entwickler über den Trigger `workflow_dispatch` auf Knopfdruck einen Datenbank-Branch für ihre User-Story erstellen. Dies würde den in der README beschriebenen manuellen Prozess zur Erstellung eines Datenbank-Branches weitestgehend ersetzen und die Effizienz des Entwicklungsprozesses erhöhen.
 
-Damit der 'check-code-quality' Job auf den erstellten Connection String zugreifen kann, schreibt der 'create-database-branch' Job diesen in den Output. Da die Datenbank auf einer Kopie der Produktionsdatenbank basiert und potenziell sensible Informationen enthält, stellt dies ein Sicherheitsrisiko dar. Der Connection String wird deshalb durch den 'create-database-branch' Job mit GPG verschlüsselt und erst im 'check-code-quality' Job wieder entschlüsselt.
+Damit der 'check-code-quality' Job auf die erstellte Datenbank-URL zugreifen kann, schreibt der 'create-database-branch' Job diese in den Output. Da die Datenbank auf einer Kopie der Produktionsdatenbank basiert und potenziell sensible Informationen enthält, stellt dies ein Sicherheitsrisiko dar. Die Datenbank-URL wird deshalb durch den 'create-database-branch' Job mit GPG verschlüsselt und erst im 'check-code-quality' Job wieder entschlüsselt.
 
 # Qualitätsszenarien
 
