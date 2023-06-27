@@ -89,7 +89,7 @@ Das nachfolgende Diagramm zeigt die Unterteilung der Anwendung in ihre einzelnen
 
 ## API-Endpunkte des Backends
 
-In der nachfolgenden Tabelle wird beschrieben, wie die API-Endpunkte des Backends angesprochen werden können. Konkrete Beispiele für API-Aufrufe sind in dem Repository unter [__tests__/sample_calls](https://github.com/Daumel/sqs-project-weather-check/tree/main/__tests__) zu finden.
+In der nachfolgenden Tabelle wird beschrieben, wie die API-Endpunkte des Backends angesprochen werden können. Konkrete Beispiele für API-Aufrufe sind in dem Repository unter [__tests__/sample_calls](https://github.com/Daumel/sqs-project-weather-check/tree/main/__tests__/sample_calls) zu finden.
 
 | Zweck | Request-Methode | URL | Query-Parameter | Body |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
