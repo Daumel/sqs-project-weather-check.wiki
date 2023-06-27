@@ -113,7 +113,7 @@ Für die Strukturierung des Next.js-Projekts wurde die Ordnerstruktur gewählt, 
 Der _components_-Ordner enthält die Frontend-React-Komponenten der Anwendung. Diese Komponenten sind die Bausteine der UI und können beliebige Elemente umfassen, von einzelnen Bedienelementen bis hin zu komplexen Modulen. Im _pages/api_-Ordner sind die Backend-Handler von Next.js für die API-Routen untergebracht. Hier befinden sich Funktionen, die API-Anfragen bearbeiten und entsprechende Antworten liefern. Der _styles_-Ordner enthält schließlich alle CSS-Dateien, die zur Darstellung der UI verwendet werden.
 
 ## Eigenständiger Job zum Erstellen eines Datenbank-Branches
-Der Job 'check-code-quality' führt Integrations- und End-to-End-Tests aus. Bevor diese durchgeführt werden können, muss ein Datenbank-Branch erstellt werden. Hierfür wurde der Job 'create-database-branch' definiert, der eine Vorbedingung des 'check-code-quality' Jobs darstellt:
+Der Job 'check-code-quality' führt Integrations- und End-to-End-Tests aus. Bevor diese durchgeführt werden können, muss ein Datenbank-Branch erstellt werden. Hierfür wurde der Job 'create-database-branch' definiert, der eine Vorbedingung des 'check-code-quality' Jobs ist:
 
 ![Workflow](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/8f64aa94-7e11-487c-a436-c27f3433adc5)
 
