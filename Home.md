@@ -112,6 +112,15 @@ Für die Strukturierung des Next.js-Projekts wurde die Ordnerstruktur gewählt, 
 
 Der _components_-Ordner enthält die Frontend-React-Komponenten der Anwendung. Diese Komponenten sind die Bausteine der UI und können beliebige Elemente umfassen, von einzelnen Bedienelementen bis hin zu komplexen Modulen. Im _pages/api_-Ordner sind die Backend-Handler von Next.js für die API-Routen untergebracht. Hier befinden sich Funktionen, die API-Anfragen bearbeiten und entsprechende Antworten liefern. Der _styles_-Ordner enthält schließlich alle CSS-Dateien, die zur Darstellung der UI verwendet werden.
 
+## Eigenständiger Job zum Erstellen eines Datenbank-Branches
+Der Job 'check-code-quality' führt Integrations- und End-to-End-Tests aus. Bevor diese durchgeführt werden können, muss ein Datenbank-Branch erstellt werden. Hierfür wurde der Job 'create-database-branch' definiert, der als Vorbedingung für den 'check-code-quality' Job festgelegt ist:
+
+![Workflow](https://github.com/Daumel/sqs-project-weather-check/assets/44206289/8f64aa94-7e11-487c-a436-c27f3433adc5)
+
+Die Entscheidung für diese Struktur beruht auf der möglichen Wiederverwendbarkeit des 'create-database-branch' Jobs. Ein mögliches Szenario könnte sein, dass Entwickler über den Trigger `workflow_dispatch` auf Knopfdruck einen Datenbank-Branch für ihre User-Story erstellen. Dies würde den in der README beschriebenen manuellen Prozess zur Erstellung eines Datenbank-Branches weitestgehend ersetzen und die Effizienz des Entwicklungsprozesses erhöhen.
+
+Damit der 'check-code-quality' Job auf den erstellten Connection String zugreifen kann, speichert der 'create-database-branch' Job diesen als Output. Da die Datenbank auf einer Kopie der Produktionsdatenbank basiert und potenziell sensible Informationen enthält, wird der Connection String durch den 'create-database-branch' Job mit GPG verschlüsselt und erst im 'check-code-quality' Job wieder entschlüsselt.
+
 # Qualitätsszenarien
 
 In diesem Abschnitt werden die Qualitätsziele anhand von Qualitätsszenarien konkretisiert und verdeutlicht.
@@ -125,7 +134,7 @@ In diesem Abschnitt werden die Qualitätsziele anhand von Qualitätsszenarien ko
 | Wartbarkeit | Verständliche Architekturdokumentation | Ein Entwickler möchte die Vorschläge für Städte alphabetisch sortiert anzeigen lassen. Mithilfe des Komponentendiagramms kann er innerhalb weniger Minuten erkennen, in welcher Datei er die erforderlichen Anpassungen vornehmen muss. |
 | Wartbarkeit | Verständliche Architekturdokumentation | Ein Entwickler möchte die API-Endpunkte der Anwendung anpassen. Mithilfe des Komponentendiagramms kann er innerhalb weniger Minuten erkennen, in welchen Dateien er die erforderlichen Anpassungen vornehmen muss. |
 | Wartbarkeit | Verständliche Logs | Ein Benutzer beschwert sich, dass bei der Eingabe eines Suchbegriffs keine Städte erscheinen. Anhand der Analyse der Logs kann ein Entwickler schnell erkennen, ob dies durch fehlerhafte Anfragen gegen die OpenWeather API verursacht wird. |
-| Sicherheit | Keine offenen Pull-Requests von Snyk | Alle von Snyk gestellten Pull-Requests werden innerhalb von 10 Werktagen einer Überprüfung unterzogen und bei fehlenden Vetos gemergt. Hinweis: Um die Features des Projekts zu demonstrieren, bleibt ein von Snyk gestellter Pull-Request offen. |
+| Sicherheit | Keine offenen Pull-Requests von Dependabot | Alle von Dependabot gestellten Pull-Requests werden innerhalb von 10 Werktagen einer Überprüfung unterzogen und bei fehlenden Vetos gemergt. Hinweis: Um die Features des Projekts zu demonstrieren, bleibt ein von Dependabot gestellter Pull-Request offen. |
 | Sicherheit | Keine offenen Issues von ZAP | Ein von dem ZED Attack Proxy erstelltes Issue wird innerhalb von 10 Werktagen einer Überprüfung unterzogen und bei bei fehlenden Vetos behoben. Hinweis: Um die Features des Projekts zu demonstrieren, bleibt das von ZAP erstellte Issue offen. |
 | Performance | Antwortzeit | Das System bearbeitet selbst bei hoher Last eine Datenbankabfrage innerhalb einer dreiviertel Sekunde. |
 
